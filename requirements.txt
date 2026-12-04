@@ -1,0 +1,2 @@
+lxml>=5.0.0
+xmlschema>=3.0.0
